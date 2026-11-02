@@ -59,7 +59,7 @@ Contributions and corrections are welcome. Before proposing an entry:
 2. Provide the project name, maintainer, URL, and a one-sentence description supported by the project's documentation.
 3. Include compatibility requirements and download/release information **only when the maintainer documents them**.
 4. Identify whether the project is an installable server mod, sample/framework, or related tool; do not mix unrelated game plugins into the directory.
-5. Submit a documentation pull request or [open an issue](https://github.com/ACEmulator/ACE/issues) suggesting the change.
+5. Suggest additions or corrections through [ACE GitHub Discussions](https://github.com/ACEmulator/ACE/discussions) or the [ACE Discord](https://discord.gg/C2WzhP9). Contributors with Wiki editing permissions may update the directory directly.
 
 Projects do not need compiled releases to be listed, but a public source repository is required for this directory. Maintainers can request corrections or removal of their listings.
 
