@@ -1,0 +1,1 @@
+* [Create/Delete Instances and Generator Notes](https://github.com/ACEmulator/ACE/wiki/Create-Delete-Instances-and-Generator-Notes)
